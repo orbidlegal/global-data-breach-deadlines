@@ -1,0 +1,60 @@
+{
+  "name": "@orbidlegal/data-breach-deadlines",
+  "version": "1.0.0",
+  "description": "Zero-dependency statutory data breach notification deadline calculator, machine-readable JSON ruleset, and DevSecOps CLI for EU GDPR and APAC (SG, TH, ID, MY).",
+  "type": "module",
+  "license": "MIT",
+  "author": "Orbid Legal (Galaxias Inc.) <founders@orbidlegal.com>",
+  "homepage": "https://orbidlegal.com/tools/data-breach-deadline",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/orbidlegal/global-data-breach-deadlines.git"
+  },
+  "bugs": {
+    "url": "https://github.com/orbidlegal/global-data-breach-deadlines/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs"
+    },
+    "./data/deadlines.json": "./data/deadlines.json"
+  },
+  "bin": {
+    "breach-deadlines": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "data/",
+    "src/",
+    "LICENSE",
+    "README.md",
+    "SKILL.md",
+    "CITATION.cff"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "cli": "node bin/cli.mjs"
+  },
+  "keywords": [
+    "data-breach",
+    "gdpr",
+    "pdpa",
+    "uu-pdp",
+    "privacy",
+    "compliance",
+    "devsecops",
+    "security",
+    "incident-response",
+    "cli",
+    "typescript"
+  ]
+}

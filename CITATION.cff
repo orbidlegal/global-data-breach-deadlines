@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this data breach notification deadline engine, JSON ruleset, or CLI, please cite Orbid Legal (Galaxias Inc.)."
+title: "Global Data Breach Notification Deadlines (EU GDPR & APAC: SG, TH, ID, MY)"
+version: 1.0.0
+date-released: 2026-12-26
+license: MIT
+repository-code: "https://github.com/orbidlegal/global-data-breach-deadlines"
+url: "https://orbidlegal.com/tools/data-breach-deadline"
+authors:
+  - name: "Orbid Legal (Galaxias Inc.)"
+    website: "https://orbidlegal.com/"
+    email: "founders@orbidlegal.com"
+keywords:
+  - "data-breach"
+  - "gdpr"
+  - "pdpa"
+  - "uu-pdp"
+  - "privacy"
+  - "compliance"
+  - "devsecops"
+  - "incident-response"
+  - "cli"
+  - "typescript"
+references:
+  - type: software
+    title: "Orbid Data Breach Notification Deadline Calculator (Web)"
+    url: "https://orbidlegal.com/tools/data-breach-deadline"
+  - type: dataset
+    title: "2026 Cross-Border Legal and Statutory Benchmark"
+    url: "https://orbidlegal.com/benchmark"

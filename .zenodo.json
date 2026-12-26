@@ -1,0 +1,51 @@
+{
+  "title": "Global Data Breach Notification Deadlines: Zero-Dependency Calculator, JSON Ruleset, and CLI (EU GDPR & APAC)",
+  "upload_type": "software",
+  "publication_date": "2026-12-26",
+  "version": "1.0.0",
+  "description": "Zero-dependency statutory data breach notification deadline calculator, machine-readable JSON ruleset, and DevSecOps CLI covering 5 verified EU and APAC jurisdictions: EU GDPR, Singapore PDPA, Thailand PDPA, Indonesia UU PDP, and Malaysia PDPA. Maintained by Orbid Legal (operated by Galaxias Inc., United States). Operational planning reference only; Galaxias Inc. is not a law firm and does not give legal advice.",
+  "creators": [
+    {
+      "name": "Orbid Legal (Galaxias Inc.)",
+      "affiliation": "Galaxias Inc., United States"
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "data-breach",
+    "gdpr",
+    "pdpa",
+    "uu-pdp",
+    "privacy",
+    "compliance",
+    "devsecops",
+    "security",
+    "incident-response",
+    "cli",
+    "typescript"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://orbidlegal.com/tools/data-breach-deadline",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://orbidlegal.com/benchmark",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://orbidlegal.com/fixed-fee-cross-border-contract-review",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/orbidlegal/global-data-breach-deadlines",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Orbid Legal (operated by Galaxias Inc., United States) is not a law firm and does not give legal advice. Contact: founders@orbidlegal.com."
+}

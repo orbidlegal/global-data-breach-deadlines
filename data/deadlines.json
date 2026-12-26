@@ -1,0 +1,163 @@
+{
+  "schemaVersion": "1.0.0",
+  "datasetVersion": "1.0.0",
+  "updatedAt": "2026-12-26",
+  "scope": "Operational planning reference covering 5 verified EU and APAC jurisdictions (EU GDPR, Singapore PDPA, Thailand PDPA, Indonesia UU PDP, Malaysia PDPA). Philippine and US state statutes are planned for v1.1 and welcome via PR.",
+  "disclaimer": "Operational planning reference only. Orbid Legal (operated by Galaxias Inc., United States) is not a law firm and does not give legal advice. Confirm statutory filing deadlines, exemptions, and filing channels with independent licensed local counsel.",
+  "liveCalculatorUrl": "https://orbidlegal.com/tools/data-breach-deadline",
+  "jurisdictions": [
+    {
+      "id": "eu_gdpr",
+      "name": "EU / Germany (GDPR)",
+      "region": "EU",
+      "timeZone": "Europe/Berlin",
+      "authorityCode": "EU DPA / BfDI",
+      "authority": "Competent EU Supervisory Authority / BfDI (Germany)",
+      "statute": "Regulation (EU) 2016/679 (GDPR) Art. 33(1), Art. 33(2) & Art. 34",
+      "statuteCitation": "GDPR Art. 33(1), Art. 33(2) & Art. 34",
+      "windowType": "hours_72",
+      "deadlineHours": 72,
+      "deadlineRule": "Controller must notify the competent supervisory authority without undue delay and, where feasible, not later than 72 hours after having become aware of the breach, unless it is unlikely to result in a risk to the rights and freedoms of natural persons. Include reasons if submitted late.",
+      "individualNoticeRule": "Notify affected data subjects without undue delay when the breach is likely to result in a high risk to the rights and freedoms of natural persons (GDPR Art. 34).",
+      "processorRule": "Processor must notify the controller without undue delay after becoming aware of a personal data breach (GDPR Art. 33(2)).",
+      "threshold": {
+        "type": "risk_based",
+        "minAffectedIndividuals": null,
+        "operator": null,
+        "description": "No fixed headcount threshold. Triggered unless the breach is unlikely to result in a risk to the rights and freedoms of natural persons."
+      },
+      "effectiveFrom": "2018-05-25",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+      "additionalSources": [
+        {
+          "title": "GDPR Official Journal (EUR-Lex ELI)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+        }
+      ]
+    },
+    {
+      "id": "sg_pdpa",
+      "name": "Singapore (PDPA)",
+      "region": "APAC",
+      "timeZone": "Asia/Singapore",
+      "authorityCode": "PDPC Singapore",
+      "authority": "Personal Data Protection Commission (PDPC Singapore)",
+      "statute": "Personal Data Protection Act 2012 (PDPA) ss. 26B, 26C & 26D; Notification of Data Breaches Regulations 2021",
+      "statuteCitation": "Singapore PDPA ss. 26B, 26C & 26D",
+      "windowType": "calendar_days_3_post_determination",
+      "deadlineHours": null,
+      "deadlineCalendarDays": 3,
+      "assessmentBenchmarkDays": 30,
+      "deadlineRule": "Once credible grounds exist, assess promptly (PDPC guidance generally expects assessment within 30 calendar days). For a notifiable breach, notify PDPC as soon as practicable and no later than the end of the 3rd calendar day following the day of determination in Asia/Singapore time.",
+      "individualNoticeRule": "Notify affected individuals as soon as practicable at the same time as or after notifying PDPC where significant harm is caused or likely (subject to statutory exceptions).",
+      "processorRule": "A data intermediary acting for another organization must notify that organization without undue delay if it has reason to believe a breach has occurred (PDPA s. 26C(3)).",
+      "threshold": {
+        "type": "headcount_or_harm",
+        "minAffectedIndividuals": 500,
+        "operator": "gte",
+        "description": "Significant scale (>= 500 affected individuals) OR significant harm (including likely harm/scale). Section 26B(4) excludes specified unauthorized acts confined to one organization; this rule engine does not model that exception."
+      },
+      "exceptionsNotModeled": [
+        "PDPA s. 26B(4) intra-organisation exclusion for specified unauthorised access, collection, use, disclosure, copying or modification confined to one organisation."
+      ],
+      "effectiveFrom": "2021-02-01",
+      "verifiedAt": "2026-11-28",
+      "sourceUrl": "https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Other-Guides/Guide-on-Managing-and-Notifying-Data-Breaches-under-the-PDPA-15-Mar-2021.pdf",
+      "additionalSources": [
+        {
+          "title": "PDPA 2012 s. 26B (Singapore Statutes Online)",
+          "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26B-"
+        },
+        {
+          "title": "PDPA 2012 s. 26C (Singapore Statutes Online)",
+          "url": "https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=pr26C-"
+        },
+        {
+          "title": "Notification of Data Breaches Regulations 2021 reg. 4",
+          "url": "https://sso.agc.gov.sg/SL/PDPA2012-S64-2021?ProvIds=pr4-"
+        },
+        {
+          "title": "PDPC Advisory Guidelines on Key Concepts in the PDPA (17 May 2022)",
+          "url": "https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Advisory-Guidelines/AG-on-Key-Concepts/Advisory-Guidelines-on-Key-Concepts-in-the-PDPA-17-May-2022.ashx"
+        }
+      ]
+    },
+    {
+      "id": "th_pdpa",
+      "name": "Thailand (PDPA)",
+      "region": "APAC",
+      "timeZone": "Asia/Bangkok",
+      "authorityCode": "PDPC Thailand",
+      "authority": "Office of the Personal Data Protection Committee (PDPC Thailand)",
+      "statute": "Thailand PDPA B.E. 2562 s. 37(4) & PDPC Notification B.E. 2565",
+      "statuteCitation": "Thailand PDPA B.E. 2562 s. 37(4) & PDPC Notification B.E. 2565",
+      "windowType": "hours_72",
+      "deadlineHours": 72,
+      "deadlineRule": "Controller must notify the Office of the PDPC without delay and, where feasible, within 72 hours of becoming aware of the breach, unless it is unlikely to result in a risk to the rights and freedoms of individuals.",
+      "individualNoticeRule": "If the breach is likely to result in a high risk to the rights and freedoms of individuals, notify affected data subjects without delay and explain the remedial measures.",
+      "processorRule": "Processor must notify the controller of any personal data breach occurring under its processing mandate.",
+      "threshold": {
+        "type": "risk_based",
+        "minAffectedIndividuals": null,
+        "operator": null,
+        "description": "No fixed headcount threshold. Triggered unless the breach poses no risk to the rights and freedoms of individuals."
+      },
+      "effectiveFrom": "2022-12-15",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://mdes.go.th/law/detail/6336",
+      "additionalSources": []
+    },
+    {
+      "id": "id_uupdp",
+      "name": "Indonesia (UU PDP)",
+      "region": "APAC",
+      "timeZone": "Asia/Jakarta",
+      "authorityCode": "Indonesia filing body/channel: confirm with local counsel",
+      "authority": "Indonesia filing body/channel: confirm with local counsel",
+      "statute": "Indonesia Law No. 27 of 2022 (UU PDP) Art. 46(1) & Art. 4(2)",
+      "statuteCitation": "Indonesia Law No. 27 of 2022 (UU PDP) Art. 46(1) & Art. 4(2)",
+      "windowType": "hours_72",
+      "deadlineHours": 72,
+      "deadlineRule": "Controller must deliver written notification within 3 x 24 hours (72 hours) upon failure to protect personal data. Confirm the current filing recipient and procedure with local counsel.",
+      "individualNoticeRule": "Written notice to both the supervisory authority and affected data subjects is required within 3 x 24 hours under UU PDP Art. 46(1). Check whether Art. 50 exemptions apply.",
+      "processorRule": "Processor must notify controller promptly per processing instructions and Law No. 27/2022 requirements.",
+      "threshold": {
+        "type": "any_failure_to_protect",
+        "minAffectedIndividuals": null,
+        "operator": null,
+        "description": "No fixed headcount threshold. General rule applies upon failure to protect personal data; check statutory exemptions with local counsel."
+      },
+      "effectiveFrom": "2022-10-17",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://peraturan.bpk.go.id/Download/224884/UU%20Nomor%2027%20Tahun%202022.pdf",
+      "additionalSources": []
+    },
+    {
+      "id": "my_pdpa",
+      "name": "Malaysia (PDPA 2024)",
+      "region": "APAC",
+      "timeZone": "Asia/Kuala_Lumpur",
+      "authorityCode": "JPDP Malaysia",
+      "authority": "Personal Data Protection Commissioner (JPDP Malaysia)",
+      "statute": "Malaysia PDPA 2010 (Act 709) s. 12B (as amended by Act A1727) & Data Breach Notification Guidelines",
+      "statuteCitation": "Malaysia PDPA 2010 s. 12B & DBN Guidelines",
+      "windowType": "hours_72",
+      "deadlineHours": 72,
+      "deadlineRule": "Controller must notify the Personal Data Protection Commissioner as soon as practicable and within 72 hours of becoming aware of a notifiable breach, per the DBN Guidelines under s. 12B.",
+      "individualNoticeRule": "Where a breach causes or is likely to cause significant harm, notify affected data subjects without unnecessary delay and not later than 7 days after notifying the Commissioner.",
+      "individualNoticeDaysAfterAuthority": 7,
+      "processorRule": "Data processors hold direct security obligations under PDPA s. 9 and should notify their controller promptly per contractual DPA windows.",
+      "threshold": {
+        "type": "headcount_or_harm",
+        "minAffectedIndividuals": 1000,
+        "operator": "gt",
+        "description": "Significant scale (> 1,000 affected data subjects, strictly exceeding 1,000) OR significant harm (including compromised sensitive personal data)."
+      },
+      "effectiveFrom": "2025-06-01",
+      "verifiedAt": "2026-11-28",
+      "sourceUrl": "https://www.pdp.gov.my/wp-content/uploads/2025/08/GP_DBN_ENG.pdf",
+      "additionalSources": []
+    }
+  ]
+}
