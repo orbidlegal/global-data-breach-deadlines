@@ -2,7 +2,7 @@
   "title": "Global Data Breach Notification Deadlines: Zero-Dependency Calculator, JSON Ruleset, and CLI (EU GDPR & APAC)",
   "upload_type": "software",
   "publication_date": "2026-12-26",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Zero-dependency statutory data breach notification deadline calculator, machine-readable JSON ruleset, and DevSecOps CLI covering 5 verified EU and APAC jurisdictions: EU GDPR, Singapore PDPA, Thailand PDPA, Indonesia UU PDP, and Malaysia PDPA. Maintained by Orbid Legal (operated by Galaxias Inc., United States). Operational planning reference only; Galaxias Inc. is not a law firm and does not give legal advice.",
   "creators": [
     {
