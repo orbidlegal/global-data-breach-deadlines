@@ -1,5 +1,7 @@
 # @orbidlegal/data-breach-deadlines
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25657821.svg)](https://doi.org/10.5281/zenodo.25657821)
+
 Zero-dependency statutory data breach notification deadline calculator, machine-readable JSON ruleset, and DevSecOps CLI for **EU GDPR** and **APAC (Singapore, Thailand, Indonesia, Malaysia)**.
 
 Built for incident-response runbooks, security engineering teams, privacy officers, and legal-ops automation on Node.js `>=18` with **zero runtime dependencies**.

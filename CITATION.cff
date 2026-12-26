@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this data breach notification deadline engine, JSON ruleset, or CLI, please cite Orbid Legal (Galaxias Inc.)."
 title: "Global Data Breach Notification Deadlines (EU GDPR & APAC: SG, TH, ID, MY)"
 version: 1.0.0
+doi: "10.5281/zenodo.25657821"
 date-released: 2026-12-26
 license: MIT
 repository-code: "https://github.com/orbidlegal/global-data-breach-deadlines"
