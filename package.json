@@ -29,7 +29,7 @@
     "./data/deadlines.json": "./data/deadlines.json"
   },
   "bin": {
-    "breach-deadlines": "./bin/cli.mjs"
+    "breach-deadlines": "bin/cli.mjs"
   },
   "files": [
     "bin/",
